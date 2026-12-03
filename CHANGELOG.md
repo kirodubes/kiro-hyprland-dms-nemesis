@@ -10,15 +10,18 @@ Format: one entry per date (`YYYY.MM.DD`), newest first.
   production `525bd27`. First change: a user without `~/.config/kiro-hyprland-dms` (made before the edition was installed, or a
   deleted folder) can log in again. Hyprland refuses a `--config` path that does not exist, so the login fell back
   to the greeter.
+- CLAUDE.md no longer lists kiro-hyprland-noctura among the noctalia editions: kiro-hyprland-noctura is retired (never an official edition; packages and repos deleted).
 
 ### Technical Details
 - `usr/bin/kiro-hyprland-dms-session`: before `exec uwsm`, `[ -x /usr/local/bin/kiro-seed-config ] && kiro-seed-config .config/kiro-hyprland-dms`
   (new helper in kiro-system-files: copies each `/etc/skel` path only when nothing is there; guarded, no
   dependency). The paths are the ones ATT seeds for this edition.
+- Docs only; no package change.
 
 ### Files Modified
 - `usr/bin/kiro-hyprland-dms-session`
 - `CLAUDE.md`, `README.md`, `CHANGELOG.md`
+- `CLAUDE.md`
 
 ## 2026.12.02
 
