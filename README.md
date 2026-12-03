@@ -1,5 +1,7 @@
 # kiro-hyprland-dms
 
+> **Testing twin** of [kiro-hyprland-dms](https://github.com/kirodubes/kiro-hyprland-dms): installs instead of it (`provides`/`conflicts`) to test changes before they reach the released edition. Not for daily use.
+
 The **Hyprland + DankMaterialShell edition** of Kiro — the Material-3 member of
 the Kiro Wayland line on the Hyprland compositor (sibling to
 [kiro-hyprland](https://github.com/kirodubes/kiro-hyprland) and

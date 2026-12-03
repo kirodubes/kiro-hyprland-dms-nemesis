@@ -3,6 +3,23 @@
 All notable changes to this config package are documented here.
 Format: one entry per date (`YYYY.MM.DD`), newest first.
 
+## 2026.12.03
+
+### What Changed
+- New testing twin `kiro-hyprland-dms-nemesis` (opt-in, not on any ISO), cloned with full history from
+  production `525bd27`. First change: a user without `~/.config/kiro-hyprland-dms` (made before the edition was installed, or a
+  deleted folder) can log in again. Hyprland refuses a `--config` path that does not exist, so the login fell back
+  to the greeter.
+
+### Technical Details
+- `usr/bin/kiro-hyprland-dms-session`: before `exec uwsm`, `[ -x /usr/local/bin/kiro-seed-config ] && kiro-seed-config .config/kiro-hyprland-dms`
+  (new helper in kiro-system-files: copies each `/etc/skel` path only when nothing is there; guarded, no
+  dependency). The paths are the ones ATT seeds for this edition.
+
+### Files Modified
+- `usr/bin/kiro-hyprland-dms-session`
+- `CLAUDE.md`, `README.md`, `CHANGELOG.md`
+
 ## 2026.12.02
 
 ### What Changed

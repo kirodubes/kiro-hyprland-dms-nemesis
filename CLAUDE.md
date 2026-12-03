@@ -1,5 +1,17 @@
 # kiro-hyprland-dms — Claude project instructions
 
+**This is kiro-hyprland-dms-nemesis, the testing twin of `~/KIRO/kiro-hyprland-dms`** (cloned with full history from production `525bd27`,
+2026-12-03). Package `kiro-hyprland-dms-nemesis` (recipe `~/KIRO-PKG-BUILD-APPS/kiro-hyprland-dms-nemesis`, flow `flow-kiro-hyprland-dms-nemesis`,
+nemesis_repo) provides/conflicts `kiro-hyprland-dms`: an opt-in swap, never on an ISO list. Every change to this edition is
+tested here first (Erik, 2026-12-03: a `-nemesis` twin for every tiling WM). **Hold:** nothing goes to production
+until Erik promotes all KiroTux ISOs at once, after considerable testing.
+
+**Sync production → twin before every flow:** `git fetch production && git merge production/main` (remote
+`production` = `~/KIRO/kiro-hyprland-dms`). **Differs from production:** the session wrapper calls `kiro-seed-config`
+(.config/kiro-hyprland-dms) so a user without the config folder still gets it (study: Kiro-HQ
+`STUDIES/TWM-CONFIG-FOLDER-STUDY.md`). **Break test** every round:
+`~/.bin/kirotux-break-test.sh --host <box-ip> kiro-hyprland-dms-nemesis`.
+
 ## Overview
 Config package for the **Kiro Hyprland + DankMaterialShell edition** — the
 Material-3 member of the KIROTUX Wayland line on the Hyprland compositor, sibling
