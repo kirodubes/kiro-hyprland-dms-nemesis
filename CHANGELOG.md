@@ -3,6 +3,21 @@
 All notable changes to this config package are documented here.
 Format: one entry per date (`YYYY.MM.DD`), newest first.
 
+## 2026.12.05
+
+### What Changed
+- **Super+Shift+D opens the app launcher (DMS spotlight) too** (Erik), next to Super+D, Space and Ctrl+Return;
+  `keybindings.txt` lists it. The key was free in this edition.
+- Merged production (the noctura retirement note, already in the twin).
+
+### Technical Details
+- One `bind(mod .. " + SHIFT + D", "Launch apps", run(dms_launcher))` line in `hyprland.lua` and
+  `hyprland-hq-dualscreen.lua`. Tested on picard as newuser.
+
+### Files Modified
+- `etc/skel/.config/kiro-hyprland-dms/hyprland.lua`, `etc/skel/.config/kiro-hyprland-dms/hyprland-hq-dualscreen.lua`,
+  `etc/skel/.config/kiro-hyprland-dms/keybindings.txt`
+
 ## 2026.12.03
 
 ### What Changed
