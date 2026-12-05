@@ -9,14 +9,20 @@ Format: one entry per date (`YYYY.MM.DD`), newest first.
 - **Super+Shift+D opens the app launcher (DMS spotlight) too** (Erik), next to Super+D, Space and Ctrl+Return;
   `keybindings.txt` lists it. The key was free in this edition.
 - Merged production (the noctura retirement note, already in the twin).
+- **The terminal config survives noctalia.** The alacritty config this edition writes had its import on one line;
+  noctalia's apply.sh (on the same account) then added its theme without a comma, and alacritty showed a red error
+  bar and ignored the file. The import is now a multi-line list, and a file broken that way is repaired at login.
 
 ### Technical Details
 - One `bind(mod .. " + SHIFT + D", "Launch apps", run(dms_launcher))` line in `hyprland.lua` and
   `hyprland-hq-dualscreen.lua`. Tested on picard as newuser.
+- scripts/alacritty-colours.sh: multi-line import with a trailing comma; before the exists-check, sed puts the comma
+  back in a broken one-line import. Checked with noctalia 5.6.0 apply.sh and tomllib (all cases valid).
 
 ### Files Modified
 - `etc/skel/.config/kiro-hyprland-dms/hyprland.lua`, `etc/skel/.config/kiro-hyprland-dms/hyprland-hq-dualscreen.lua`,
   `etc/skel/.config/kiro-hyprland-dms/keybindings.txt`
+- etc/skel/.config/kiro-hyprland-dms/scripts/alacritty-colours.sh
 
 ## 2026.12.03
 
