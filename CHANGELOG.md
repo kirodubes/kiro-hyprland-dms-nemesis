@@ -21,7 +21,6 @@ Format: one entry per date (`YYYY.MM.DD`), newest first.
 ### Files Modified
 - `usr/bin/kiro-hyprland-dms-session`
 - `CLAUDE.md`, `README.md`, `CHANGELOG.md`
-- `CLAUDE.md`
 
 ## 2026.12.02
 
