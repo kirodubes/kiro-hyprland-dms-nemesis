@@ -99,6 +99,7 @@
 
 ── 5. Desktop Shell (DankMaterialShell) ───────────────────────────────────────
   super + D               Launch apps (DMS spotlight)
+  super + shift + D       Launch apps (DMS spotlight)
   super + Space           Launch apps (DMS spotlight)
   super + ctrl + Return   Launch apps (DMS spotlight)
   super + S               Control center

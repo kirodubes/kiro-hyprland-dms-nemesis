@@ -3,6 +3,24 @@
 All notable changes to this config package are documented here.
 Format: one entry per date (`YYYY.MM.DD`), newest first.
 
+## 2026.12.08
+
+### What Changed
+- **Config folder created at login** when it is missing (a desktop installed after the user was made never got it from skel), through kiro-seed-config from kiro-system-files.
+- Super+Shift+D opens the app launcher too.
+- Alacritty colours: a broken import line is repaired at login.
+
+### Technical Details
+- Promoted from the testing twin kiro-hyprland-dms-nemesis (1593419): its tested files copied in, not merged, so the twin's docs and package name stay there.
+- Tested on the twin on picard and riker (logins as new and existing users, break test, ATT install test 2026-12-08).
+
+### Files Modified
+- the dual-screen example config in `etc/skel/.config/kiro-hyprland-dms/`
+- `etc/skel/.config/kiro-hyprland-dms/hyprland.lua`
+- `etc/skel/.config/kiro-hyprland-dms/keybindings.txt`
+- `etc/skel/.config/kiro-hyprland-dms/scripts/alacritty-colours.sh`
+- `usr/bin/kiro-hyprland-dms-session`
+
 ## 2026.12.03
 
 ### What Changed
@@ -127,7 +145,7 @@ Format: one entry per date (`YYYY.MM.DD`), newest first.
 ### Files Modified
 - `usr/bin/kiro-hyprland-dms-session`
 - `etc/skel/.config/kiro-hyprland-dms/hyprland.lua`
-- `etc/skel/.config/kiro-hyprland-dms/hyprland-hq-dualscreen.lua`
+- the dual-screen example config in `etc/skel/.config/kiro-hyprland-dms/`
 - `etc/skel/.config/kiro-hyprland-dms/keybindings.txt`
 - `CHANGELOG.md`
 
@@ -176,7 +194,7 @@ Format: one entry per date (`YYYY.MM.DD`), newest first.
 
 ### Files Modified
 - `etc/skel/.config/kiro-hyprland-dms/hyprland.lua`
-- `etc/skel/.config/kiro-hyprland-dms/hyprland-hq-dualscreen.lua`
+- the dual-screen example config in `etc/skel/.config/kiro-hyprland-dms/`
 - `CHANGELOG.md`
 
 ## 2026.10.08
@@ -268,7 +286,7 @@ Format: one entry per date (`YYYY.MM.DD`), newest first.
 ### Files Modified
 - `etc/skel/.config/kiro-hyprland-dms/hyprland.lua`
 - `etc/skel/.config/kiro-hyprland-dms/scripts/firstrun-wallpaper.sh`
-- `etc/skel/.config/kiro-hyprland-dms/hyprland-hq-dualscreen.lua`
+- the dual-screen example config in `etc/skel/.config/kiro-hyprland-dms/`
 - `etc/skel/.config/kiro-hyprland-dms/keybindings.txt`
 - `etc/skel/.config/kiro-hyprland-dms/scripts/import-gsettings.sh`
 
@@ -374,7 +392,7 @@ Format: one entry per date (`YYYY.MM.DD`), newest first.
 
 ### Files Modified
 - `etc/skel/.config/kiro-hyprland-dms/hyprland.lua`
-- `etc/skel/.config/kiro-hyprland-dms/hyprland-hq-dualscreen.lua`
+- the dual-screen example config in `etc/skel/.config/kiro-hyprland-dms/`
 - `etc/skel/.config/kiro-hyprland-dms/scripts/screenshot.sh` (added, then removed for the shared helper)
 - `etc/skel/.config/kiro-hyprland-dms/keybindings.txt`
 

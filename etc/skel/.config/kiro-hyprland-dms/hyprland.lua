@@ -321,6 +321,7 @@ bind(mod .. " + SHIFT + R",      "Reload Hyprland",  run("hyprctl reload"))
 
 -- DankMaterialShell (bar / launcher / lock / wallpaper / settings)
 bind(mod .. " + D",              "Launch apps",         run(dms_launcher))
+bind(mod .. " + SHIFT + D",      "Launch apps",         run(dms_launcher))
 bind(mod .. " + Space",          "Launch apps",         run(dms_launcher))
 bind(mod .. " + CTRL + Return",  "Launch apps",         run(dms_launcher))
 bind(mod .. " + S",              "Control center",      run(dms_controlpanel))
